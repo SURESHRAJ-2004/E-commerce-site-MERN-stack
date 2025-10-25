@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(cors());
 
 // Database Connection With MongoDB
-mongoose.connect("mongodb+srv://suresh1778_db_user:B8XGXSWsbNTGTbeI@cluster0.bmha7hl.mongodb.net/E-commerce");
+mongoose.connect("mongodb+srv://<db_user>:<pass>@cluster0.bmha7hl.mongodb.net/E-commerce");
 
 
 // paste your mongoDB Connection string above with password
@@ -245,4 +245,5 @@ app.post("/removeproduct", async (req, res) => {
 app.listen(port, (error) => {
   if (!error) console.log("Server Running on port " + port);
   else console.log("Error : ", error);
+
 });
